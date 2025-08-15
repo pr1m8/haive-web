@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url("./theme-variables.css");
+
+@layer base {
+  :root {
+    --background: 0 0% 93%;
+    --foreground: 0 0% 5%;
+    --card: 0 0% 89%;
+    --card-foreground: 0 0% 5%;
+    --popover: 0 0% 89%;
+    --popover-foreground: 0 0% 5%;
+    --primary: 4 56% 35%;
+    --primary-foreground: 0 0% 95%;
+    --secondary: 34 56% 35%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 77%;
+    --muted-foreground: 0 0% 30%;
+    --accent: 334 56% 40%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 12 94% 58%;
+    --destructive-foreground: 0 0% 0%;
+    --border: 0 0% 82%;
+    --input: 0 0% 82%;
+    --ring: 354 56% 27%;
+    --chart-1: 4 56% 30%;
+    --chart-2: 154 56% 30%;
+    --chart-3: 214 56% 30%;
+    --chart-4: 334 56% 30%;
+    --chart-5: 34 56% 30%;
+    --radius: 0.25rem;
+
+    /* Keep sidebar variables */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 0 0% 8%;
+    --foreground: 0 0% 95%;
+    --card: 0 0% 17%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 17%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 4 56% 23%;
+    --primary-foreground: 0 0% 95%;
+    --secondary: 35 56% 25%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 0 0% 34%;
+    --muted-foreground: 0 0% 70%;
+    --accent: 334 56% 22%;
+    --accent-foreground: 0 0% 95%;
+    --destructive: 12 94% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 34%;
+    --input: 0 0% 37%;
+    --ring: 354 56% 27%;
+    --chart-1: 4 56% 30%;
+    --chart-2: 154 56% 30%;
+    --chart-3: 214 56% 30%;
+    --chart-4: 334 56% 30%;
+    --chart-5: 34 56% 30%;
+
+    /* Keep sidebar variables */
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+body {
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.animate-slide-in {
+  animation: slideInRight 0.3s ease-out;
+}

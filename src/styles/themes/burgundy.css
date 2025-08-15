@@ -1,0 +1,23 @@
+/* Burgundy Theme Variables */
+.theme-burgundy {
+  --background: 10 10 15;
+  --foreground: 240 10 96;
+  --card: 20 14 20;
+  --card-foreground: 240 10 96;
+  --popover: 20 14 20;
+  --popover-foreground: 240 10 96;
+  --primary: 346 77 49;
+  --primary-foreground: 355 7 97;
+  --secondary: 20 14 20;
+  --secondary-foreground: 240 10 96;
+  --muted: 20 14 20;
+  --muted-foreground: 240 10 70;
+  --accent: 346 77 49;
+  --accent-foreground: 355 7 97;
+  --destructive: 0 84 60;
+  --destructive-foreground: 0 0 98;
+  --border: 20 14 20;
+  --input: 20 14 20;
+  --ring: 346 77 49;
+  --radius: 0.5rem;
+}

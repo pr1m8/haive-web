@@ -1,0 +1,137 @@
+{
+  // Editor Settings
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  "editor.defaultFormatter": "trunk.io",
+  "editor.rulers": [80, 120],
+  "editor.wordWrap": "on",
+  "editor.tabSize": 2,
+  "editor.detectIndentation": false,
+  
+  // TypeScript Settings
+  "typescript.preferences.importModuleSpecifier": "relative",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  
+  // File Associations
+  "files.associations": {
+    "*.css": "tailwindcss",
+    ".env*": "dotenv"
+  },
+  
+  // File Exclusions
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/node_modules": true,
+    "**/.next": true,
+    "**/dist": true,
+    "**/build": true,
+    "**/.turbo": true
+  },
+  
+  // Search Exclusions
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/bower_components": true,
+    "**/*.code-search": true,
+    "**/.next": true,
+    "**/dist": true,
+    "**/build": true,
+    "**/.turbo": true,
+    "**/coverage": true
+  },
+  
+  // Tailwind CSS
+  "tailwindCSS.experimental.classRegex": [
+    ["cva\\(([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"],
+    ["cn\\(([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"],
+    ["clsx\\(([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"]
+  ],
+  "tailwindCSS.includeLanguages": {
+    "typescript": "javascript",
+    "typescriptreact": "javascript"
+  },
+  
+  // ESLint
+  "eslint.workingDirectories": [
+    {
+      "mode": "auto"
+    }
+  ],
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+  
+  // Prettier (if using alongside Trunk)
+  "[typescript]": {
+    "editor.defaultFormatter": "trunk.io"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "trunk.io"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "trunk.io"
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "trunk.io"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "trunk.io"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "trunk.io"
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "trunk.io"
+  },
+  
+  // Git
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
+  
+  // Terminal
+  "terminal.integrated.env.osx": {
+    "FIG_NEW_SESSION": "1"
+  },
+  
+  // Other Extensions
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact"
+  },
+  
+  // Spelling
+  "cSpell.words": [
+    "Staidium",
+    "supabase",
+    "tailwindcss",
+    "shadcn",
+    "nextjs",
+    "trpc",
+    "tanstack",
+    "zustand",
+    "jotai",
+    "clsx",
+    "cva",
+    "cmdk",
+    "lucide",
+    "radix",
+    "sonner",
+    "vaul",
+    "zod",
+    "hookform",
+    "cohere",
+    "anthropic",
+    "openai",
+    "haive"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "recommendations": [
+    // Essential
+    "trunk.io",
+    "dbaeumer.vscode-eslint",
+    "bradlc.vscode-tailwindcss",
+    "ms-vscode.vscode-typescript-next",
+    
+    // React/Next.js
+    "dsznajder.es7-react-js-snippets",
+    "burkeholland.simple-react-snippets",
+    
+    // Database
+    "mtxr.sqltools",
+    "mtxr.sqltools-driver-pg",
+    
+    // Git
+    "eamodio.gitlens",
+    "donjayamanne.githistory",
+    
+    // Utilities
+    "christian-kohler.npm-intellisense",
+    "christian-kohler.path-intellisense",
+    "mikestead.dotenv",
+    "streetsidesoftware.code-spell-checker",
+    "wix.vscode-import-cost",
+    "formulahendry.auto-rename-tag",
+    "naumovs.color-highlight",
+    
+    // Markdown
+    "yzhang.markdown-all-in-one",
+    "bierner.markdown-preview-github-styles",
+    
+    // Testing
+    "orta.vscode-jest",
+    "firsttris.vscode-jest-runner",
+    
+    // AI Assistance
+    "github.copilot",
+    "github.copilot-chat"
+  ]
+}
